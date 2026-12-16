@@ -2,6 +2,8 @@
 
 ### In this project, I will be going through the process I underwent in order to design and construct my solar powered car. This will include all the necessary knowledge needed to understand how to create this project, any problems or obstacles I encountered along the way, how I go about solving these challenges, and the final results once my project is finished.
 
+
+
 ## First Lesson: Controlling an LED
 
 ### The first step in my learning was understanding how to use the pins on the microcontroller to turn an LED on and off. 
