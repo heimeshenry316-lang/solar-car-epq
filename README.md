@@ -16,9 +16,7 @@
 
 
 <p align="center">
-  <img src="images/led.jpg"
-       alt="LED component"
-       width="300">
+  <img src="./assets/led.svg" alt="Illustration of a light-emitting diode showing its anode, cathode and emitted light" width="450">
   <br>
-  <em>Figure 1: Light Emitting Diode (LED)</em>
+  <em>Figure 1: Light-emitting diode (LED).</em>
 </p>
