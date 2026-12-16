@@ -1,22 +1,56 @@
-# Solar Powered Car
+# Solar-Powered Autonomous Car
 
-### In this project, I will be going through the process I underwent in order to design and construct my solar powered car. This will include all the necessary knowledge needed to understand how to create this project, any problems or obstacles I encountered along the way, how I go about solving these challenges, and the final results once my project is finished.
+This repository documents the research, learning, design and development of my EPQ project: a small solar-powered car with autonomous features.
 
+The project is being developed in stages. This repository records what I have learned, the practical work I have completed, problems encountered, changes made and the results of testing. Planned work is not presented as completed work.
 
+## Project aims
 
-## First Lesson: Controlling an LED
+- Develop practical electronics and Arduino programming skills.
+- Investigate how solar energy can be converted into electrical energy to power a vehicle.
+- Design and construct a compact chassis.
+- Explore sensors and autonomous control.
+- Test the prototype, analyse its performance and identify improvements.
 
-### The first step in my learning was understanding how to use the pins on the microcontroller to turn an LED on and off. 
+## Repository guide
 
-### Firstly, I had to gain a deep understanding of semiconductors and LEDs ,which was something that was simultaneous with my A Level Physics Learning. What I found particularly interesting was learning how LEDs produce light through the emission of photons. When a charge carrier drops in energy level, a photon is emitted, with the difference between the energy levels determine the frequency, and hence, the colour of the LED
+| Folder or file | Contents |
+|---|---|
+| [Arduino lessons](arduino/lessons/) | Arduino sketches created while learning programming and electronics |
+| [Assets](assets/) | Diagrams and images used in the documentation |
+| [Project log template](docs/PROJECT-LOG-TEMPLATE.md) | A consistent format for recording experiments and progress |
+| [LED lesson](README.md#lesson-1-controlling-an-led) | First practical Arduino lesson and reflection |
 
-### Building this circuit was pretty simple, as it only involved an LED, resistor, some Jumper wires, a breadboard and the microcontroller itself. At first, using the breadboard was quite challenging as the circuit could only work if I connected the wires in the correct rows: this was something I struggled at first, but after being patient and taking my time, I was able to figure it out
+## Learning and development
 
-### The code itself was also quite straightforward to write, as it didn't require any complex functions or conditionals in order to run
+### Lesson 1: Controlling an LED
 
+My first step in learning Arduino was understanding how to use the pins on a microcontroller to switch an LED on and off.
+
+I investigated the physics of semiconductors and LEDs alongside my A-level Physics studies. I was particularly interested in how light is produced: when electrons and holes recombine in a semiconductor, energy can be released as photons. The energy of the photons is related to the band gap and determines the frequency (and therefore the colour) of the emitted light.
+
+Building the circuit introduced me to using a breadboard, connecting components in the correct rows and checking circuit connections. I initially found the breadboard layout challenging, but careful checking helped me understand how its internal connections work.
+
+The first Arduino sketches are saved in [arduino/lessons](arduino/lessons/).
 
 <p align="center">
-  <img src="./assets/led.svg" alt="Illustration of a light-emitting diode showing its anode, cathode and emitted light" width="450">
+  <img src="assets/led.svg" alt="Educational illustration of an LED, showing its anode, cathode and emitted light" width="450">
   <br>
-  <em>Figure 1: Light-emitting diode (LED).</em>
+  <em>Figure 1: Simplified illustration of a light-emitting diode.</em>
 </p>
+
+## Project status
+
+This is a work in progress. Components, circuit designs, chassis dimensions and test results will be added as they are selected, built and measured.
+
+## Documentation principles
+
+- Record dates and the purpose of each practical session.
+- Keep original code and explain later improvements.
+- Include photographs, circuit diagrams and measured results where available.
+- Explain problems and how they were investigated.
+- Distinguish clearly between completed work, current work and future plans.
+- Cite external sources used for research.
+
+---
+*EPQ engineering project — development notes and evidence.*
