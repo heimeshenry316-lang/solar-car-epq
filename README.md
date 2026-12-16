@@ -12,9 +12,8 @@ This part of my repository shows how I have been developing my Arduino skills wh
 
 | Folder or file | Contents |
 |---|---|
-| [Arduino lessons](arduino/lessons/) | Arduino sketches created while learning programming and electronics |
-| [Assets](assets/) | Diagrams and images used in the documentation |
-| [Project log template](docs/PROJECT-LOG-TEMPLATE.md) | A consistent format for recording experiments and progress |
+| [Arduino lessons](arduino/lessons/) |The codes I have created throughout my Arduino learning |
+| [Assets](assets/) | All diagrams and images used in this section of the repository |
 | [LED lesson](README.md#lesson-1-controlling-an-led) | First practical Arduino lesson and reflection |
 
 ## Learning and development
