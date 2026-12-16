@@ -1,16 +1,12 @@
 # Solar-Powered Autonomous Car
 
-This repository documents the research, learning, design and development of my EPQ project: a small solar-powered car with autonomous features.
+This part of my repository shows how I have been developing my Arduino skills when it comes to my project to construct my solar powered car. All the code I create will be found in this part of the repository, and I will try to provide a detailed explaination of the steps, challenges I've encountered,  and solutions to these problems.
 
-The project is being developed in stages. This repository records what I have learned, the practical work I have completed, problems encountered, changes made and the results of testing. Planned work is not presented as completed work.
+## Arduino Project aims
 
-## Project aims
-
-- Develop practical electronics and Arduino programming skills.
-- Investigate how solar energy can be converted into electrical energy to power a vehicle.
-- Design and construct a compact chassis.
-- Explore sensors and autonomous control.
-- Test the prototype, analyse its performance and identify improvements.
+- Developing electronics and Arduino skills
+- Discovering how solar energy can be converted into electrical energy to power a vehicle
+- Learning how a solar panel can be used to power a motor
 
 ## Repository guide
 
@@ -27,7 +23,7 @@ The project is being developed in stages. This repository records what I have le
 
 My first step in learning Arduino was understanding how to use the pins on a microcontroller to switch an LED on and off.
 
-I investigated the physics of semiconductors and LEDs alongside my A-level Physics studies. I was particularly interested in how light is produced: when electrons and holes recombine in a semiconductor, energy can be released as photons. The energy of the photons is related to the band gap and determines the frequency (and therefore the colour) of the emitted light.
+I investigated the physics of semiconductors and LEDs which is simultaneous to what I've be learning in A-level Physics. I was particularly interested in how light is produced: when electrons and holes recombine in a semiconductor, energy can be released as photons. The energy of the photons is related to the band gap and determines the frequency (and therefore the colour) of the emitted light.
 
 Building the circuit introduced me to using a breadboard, connecting components in the correct rows and checking circuit connections. I initially found the breadboard layout challenging, but careful checking helped me understand how its internal connections work.
 
