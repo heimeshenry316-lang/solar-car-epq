@@ -11,7 +11,9 @@ The project will cover:
 
 ## Project documentation
 
-The detailed learning diary, Arduino sketches and current project documentation are maintained on the [Arduino-lessons branch](https://github.com/heimeshenry316-lang/solar-car-epq/tree/Arduino-lessons).
+The detailed section for Arduino sketches and learning are found on the [Arduino-lessons branch](https://github.com/heimeshenry316-lang/solar-car-epq/tree/Arduino-lessons).
+
+The detailed section for python sketches and learning are found on the [Python-lessons branch](https://github.com/heimeshenry316-lang/solar-car-epq/tree/Python-lessons).
 
 Start with the [project README](https://github.com/heimeshenry316-lang/solar-car-epq/blob/Arduino-lessons/README.md).
 
