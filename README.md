@@ -1,6 +1,6 @@
 # Solar-Powered Autonomous Car
 
-This part of my repository shows how I have been developing my Arduino skills when it comes to my project to construct my solar powered car. All the code I create will be found in this part of the repository, and I will try to provide a detailed explaination of the steps, challenges I've encountered,  and solutions to these problems.
+This part of my repository shows how I have been developing my Arduino skills when it comes to my project to construct my solar powered autonomous car. All the code I create will be found in this part of the repository, and I will try to provide a detailed explaination of the steps, challenges I've encountered,  and solutions to these problems.
 
 ## Arduino Project aims
 
