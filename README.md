@@ -2,6 +2,8 @@
 
 I am documenting the research, practical learning and engineering development involved in designing and building a small solar-powered car with autonomous features.
 
+The main question I am focusing on is: How can autonomous control and solar energy be integrated to a small scale vehicle, and how effective can it ultimately operate?
+
 The project will cover:
 - Arduino programming and electronics.
 - Solar energy and electrical power.
